@@ -11,7 +11,7 @@ title: Соавторство и вклад в развитие проекта.
 
 ### Алгоритм внесения правок (Workflow)
 
-1. **Создание форка:** Сделайте форк репозитория Журнала  [techlab-journal-attendance](https://github.com/eaststandart/techlab-journal-attendance) и, при необходимости, репозитория сайта [eaststandart.github.io](https://eaststandart.github.io/).
+1. **Создание форка:** Сделайте форк репозитория Журнала [techlab-journal-attendance](https://github.com/eaststandart/techlab-journal-attendance) и, при необходимости, репозитория сайта [eaststandart.github.io](https://eaststandart.github.io/).
 2. **Локальная ветка:** Создайте новую изолированную Git-ветку у себя в форке под конкретную задачу.
 3. **Реализация правок:** Внесите изменения в код Python, JavaScript или разметку Liquid, строго следуя техническим правилам проекта.
 4. **Отправка изменений:** Опубликуйте ветку в своем форке и откройте запрос на слияние (*Pull Request*) в ветку `main` оригинального проекта.
