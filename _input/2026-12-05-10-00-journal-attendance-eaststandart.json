@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "day": "суббота",
+  "time": "10:00",
+  "teacher_username": "TechLab",
+  "teacher_login": "eaststandart",
+  "present_permanent": [
+    {
+      "name": "Безин Илья"
+    },
+    {
+      "name": "Загородний Денис"
+    },
+    {
+      "name": "Климов Данил"
+    }
+  ],
+  "newbies": [
+    {
+      "name": "Семен Ковток",
+      "direction": "электронное конструирование",
+      "tag": "#"
+    }
+  ],
+  "probation": [
+    {
+      "name": "Дарина",
+      "direction": "электронное конструирование"
+    }
+  ]
+}
