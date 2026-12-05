@@ -32,6 +32,9 @@ config:
       direction: "электронное конструирование"
     - name: "Климов Данил"
       direction: "электронное конструирование"
+    - name: "Ковток Семён"
+      direction: "электронное конструирование"
+      tag: "#techlab-kovtok-semyon"
     - name: "Коробицин Рома"
       direction: "электронное конструирование"
     - name: "Туцкин Игорь"
@@ -47,6 +50,12 @@ config:
       direction: "электронное конструирование"
     - name: "Подвезько Иван"
       direction: "столярное дело"
+    - name: "Чепурной Евгений"
+      direction: "электронное конструирование"
+      tag: "#techlab-chepurnoy-evgeniy"
+    - name: "Шевырев Алексей"
+      direction: "электронное конструирование"
+      tag: "#techlab-shevyrev-aleksey"
 
 воскресенье:
   "10:00":
